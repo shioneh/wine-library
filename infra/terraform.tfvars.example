@@ -1,0 +1,4 @@
+# Copy to terraform.tfvars and adjust. terraform.tfvars is git-ignored.
+aws_region      = "ap-northeast-1"
+# aws_profile   = "my-profile"
+frontend_origin = "http://localhost:5173"
